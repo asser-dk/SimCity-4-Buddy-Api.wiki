@@ -46,6 +46,7 @@ apiKey|Developers individual API key. Required privilege is "PostPlugin"
     POST http://api.sc4buddy.sexyfishhorse.com/plugins
 
 **Payload:**  
+
 	{
 		"Name" : "My plugin",
 		"Author" : "SexyFishHorse",
@@ -56,6 +57,7 @@ apiKey|Developers individual API key. Required privilege is "PostPlugin"
     201 Created  
   
 **Response content:**
+
 	{
 		"Id" : "7020e783-7c2d-4edd-b9b8-c1551aeda590",
 		"Name" : "My plugin",
