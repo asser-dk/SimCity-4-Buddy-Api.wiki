@@ -53,7 +53,7 @@ apiKey|Developers individual API key. Required privilege is "PostPlugin"
 	}
 ##Example response
     201 Created  
-
+  
 	{
 		"Id" : "7020e783-7c2d-4edd-b9b8-c1551aeda590",
 		"Name" : "My plugin",
